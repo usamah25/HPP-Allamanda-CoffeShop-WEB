@@ -1,0 +1,37 @@
+# Supabase local configuration for Allamanda HPP
+# Used by `supabase start` and `supabase db reset` (local & CI).
+# Demo seed is on-demand only via RPC public.seed_demo_data() (0005_seed_demo_data.sql); auto-seeding stays disabled.
+
+project_id = "allamanda-hpp"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+shadow_port = 54320
+major_version = 15
+
+[db.seed]
+enabled = false
+
+[studio]
+enabled = true
+port = 54323
+
+[auth]
+enabled = true
+site_url = "http://127.0.0.1:3000"
+enable_signup = true
+
+[auth.email]
+enable_signup = true
+enable_confirmations = false
+
+[storage]
+enabled = true
+file_size_limit = "5MiB"

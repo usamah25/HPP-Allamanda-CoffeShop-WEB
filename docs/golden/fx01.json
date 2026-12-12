@@ -1,0 +1,134 @@
+{
+  "capacity": {
+    "reconciliation": {
+      "resource_total": "10000000.000000000000",
+      "allocated_total": "10000000.000000000000",
+      "absorbed_total": "8800000.000000000000",
+      "unused_total": "1200000.000000000000"
+    },
+    "rates": {
+      "Persiapan bahan": "100.000000000000",
+      "Mesin kopi": "300.000000000000",
+      "Pembuatan minuman": "250.000000000000",
+      "Pengemasan": "40.000000000000"
+    },
+    "products": {
+      "Es Kopi Gula Aren": {
+        "material": "11115.000000000000",
+        "labor": "950.000000000000",
+        "overhead": "340.000000000000",
+        "batch": "12405.000000000000",
+        "unit": "12405.000000000000"
+      },
+      "Cafe Latte": {
+        "material": "19063.157894736842",
+        "labor": "950.000000000000",
+        "overhead": "340.000000000000",
+        "batch": "20353.157894736842",
+        "unit": "20353.157894736842"
+      },
+      "Americano": {
+        "material": "6000.000000000000",
+        "labor": "600.000000000000",
+        "overhead": "340.000000000000",
+        "batch": "6940.000000000000",
+        "unit": "6940.000000000000"
+      }
+    }
+  },
+  "pricing": [
+    {
+      "cost": 20000,
+      "method": "markup",
+      "percent": 25,
+      "step": 1,
+      "raw": "25000.000000000000",
+      "suggested": "25000.000000000000"
+    },
+    {
+      "cost": 20000,
+      "method": "margin",
+      "percent": 20,
+      "step": 1,
+      "raw": "25000.000000000000",
+      "suggested": "25000.000000000000"
+    },
+    {
+      "cost": 20000,
+      "method": "margin",
+      "percent": 25,
+      "step": 1,
+      "raw": "26666.666666666667",
+      "suggested": "26667.000000000000"
+    },
+    {
+      "cost": 20000,
+      "method": "margin",
+      "percent": 25,
+      "step": 100,
+      "raw": "26666.666666666667",
+      "suggested": "26700.000000000000"
+    },
+    {
+      "cost": 12405,
+      "method": "markup",
+      "percent": 80,
+      "step": 1,
+      "raw": "22329.000000000000",
+      "suggested": "22329.000000000000"
+    },
+    {
+      "cost": 12405,
+      "method": "margin",
+      "percent": 55,
+      "step": 1,
+      "raw": "27566.666666666667",
+      "suggested": "27567.000000000000"
+    },
+    {
+      "cost": 12405,
+      "method": "margin",
+      "percent": 55,
+      "step": 500,
+      "raw": "27566.666666666667",
+      "suggested": "28000.000000000000"
+    }
+  ],
+  "absorb_all": {
+    "reconciliation": {
+      "resource_total": "10000000.000000000000",
+      "allocated_total": "10000000.000000000000",
+      "absorbed_total": "10000000.000000000000",
+      "unused_total": "0E-12"
+    },
+    "rates": {
+      "Persiapan bahan": "132.000000000000",
+      "Mesin kopi": "320.000000000000",
+      "Pembuatan minuman": "280.000000000000",
+      "Pengemasan": "46.666666666667"
+    },
+    "products": {
+      "Es Kopi Gula Aren": {
+        "material": "11115.000000000000",
+        "labor": "1104.000000000000",
+        "overhead": "366.666666666667",
+        "batch": "12585.666666666667",
+        "unit": "12585.666666666667"
+      },
+      "Cafe Latte": {
+        "material": "19063.157894736842",
+        "labor": "1104.000000000000",
+        "overhead": "366.666666666667",
+        "batch": "20533.824561403509",
+        "unit": "20533.824561403509"
+      },
+      "Americano": {
+        "material": "6000.000000000000",
+        "labor": "692.000000000000",
+        "overhead": "366.666666666667",
+        "batch": "7058.666666666667",
+        "unit": "7058.666666666667"
+      }
+    }
+  }
+}

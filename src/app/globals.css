@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+:root {
+  --accent: #f26a1b;
+  --accent-surface: #fff5ef;
+  --ink: #111111;
+  --muted: #777777;
+  --nav-inactive: #9a9a9a;
+  --line: #ebebeb;
+  --surface: #f6f6f6;
+  --background: #ffffff;
+
+  --disabled-bg: #d9d9d9;
+  --disabled-fg: #8a8a8a;
+
+  --danger: #c0392b;
+  --danger-text: #8c2a20;
+  --danger-surface: #fdecea;
+  --danger-border: #f3c3bd;
+
+  --success: #2e7d4f;
+  --success-surface: #edf7f1;
+
+  --warning: #b7791f;
+  --warning-text: #7a5410;
+  --warning-surface: #fff6e5;
+  --warning-border: #f1d9a6;
+}
+
+@theme inline {
+  --color-accent: var(--accent);
+  --color-accent-surface: var(--accent-surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-nav-inactive: var(--nav-inactive);
+  --color-line: var(--line);
+  --color-surface: var(--surface);
+  --color-background: var(--background);
+  --color-disabled-bg: var(--disabled-bg);
+  --color-disabled-fg: var(--disabled-fg);
+  --color-danger: var(--danger);
+  --color-danger-text: var(--danger-text);
+  --color-danger-surface: var(--danger-surface);
+  --color-danger-border: var(--danger-border);
+  --color-success: var(--success);
+  --color-success-surface: var(--success-surface);
+  --color-warning: var(--warning);
+  --color-warning-text: var(--warning-text);
+  --color-warning-surface: var(--warning-surface);
+  --color-warning-border: var(--warning-border);
+  --font-sans: var(--font-outfit), "Outfit", system-ui, -apple-system, sans-serif;
+}
+
+html,
+body {
+  background-color: var(--background);
+  color: var(--ink);
+  font-family: var(--font-outfit), "Outfit", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom orange range slider matching Allamanda PricingScreen */
+input[type="range"].allamanda-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 9999px;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"].allamanda-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: #f26a1b;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(17, 17, 17, 0.25);
+  cursor: pointer;
+}
+
+input[type="range"].allamanda-slider::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: #f26a1b;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(17, 17, 17, 0.25);
+  cursor: pointer;
+}
+
+/* Safe area padding for mobile bottom bar */
+.pb-safe {
+  padding-bottom: max(0.25rem, env(safe-area-inset-bottom));
+}
