@@ -145,9 +145,8 @@ Deno.serve(async (req: Request) => {
   if (action === "list") {
     const { data: rows, error: listErr } = await adminClient
       .from("workspace_members")
-      .select("user_id, role, created_at")
-      .eq("workspace_id", workspaceId)
-      .order("created_at", { ascending: true });
+      .select("user_id, role")
+      .eq("workspace_id", workspaceId);
 
     if (listErr) {
       return jsonResponse({ error: "Gagal memuat daftar pengguna." }, 500);
@@ -166,7 +165,7 @@ Deno.serve(async (req: Request) => {
           fullName:
             typeof meta.full_name === "string" ? meta.full_name.trim() : "",
           role: row.role === "owner" ? ("owner" as const) : ("admin" as const),
-          createdAt: String(row.created_at),
+          createdAt: u?.created_at ?? "",
           lastSignInAt: u?.last_sign_in_at ?? null,
           isCurrentUser: row.user_id === caller.id,
         };
