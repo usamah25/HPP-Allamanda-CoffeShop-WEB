@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1220" viewBox="0 0 1440 1220">
+  <defs>
+    <marker id="uc-arrow" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#000000"/>
+    </marker>
+    </defs>
+  <rect x="0" y="0" width="1440" height="1220" fill="#FFFFFF"/>
+  <rect x="200" y="30" width="1040" height="1160" fill="#FFFFFF" stroke="#000000" stroke-width="1.6"/>
+<line x1="200" y1="68" x2="1240" y2="68" stroke="#000000" stroke-width="1.4"/>
+<text x="720.0" y="55.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#000000">Allamanda HPP — Sistem Perhitungan HPP Coffee Shop</text>
+<circle cx="96.0" cy="597.0" r="12" fill="#FFFFFF" stroke="#000000" stroke-width="1.6"/>
+<line x1="96.0" y1="609.0" x2="96.0" y2="645.0" stroke="#000000" stroke-width="1.6"/>
+<line x1="74.0" y1="621.0" x2="118.0" y2="621.0" stroke="#000000" stroke-width="1.6"/>
+<line x1="96.0" y1="645.0" x2="78.0" y2="671.0" stroke="#000000" stroke-width="1.6"/>
+<line x1="96.0" y1="645.0" x2="114.0" y2="671.0" stroke="#000000" stroke-width="1.6"/>
+<text x="96.0" y="687.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#000000">Pemilik</text>
+<text x="96.0" y="705.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#000000">(Owner)</text>
+<circle cx="1344.0" cy="597.0" r="12" fill="#FFFFFF" stroke="#000000" stroke-width="1.6"/>
+<line x1="1344.0" y1="609.0" x2="1344.0" y2="645.0" stroke="#000000" stroke-width="1.6"/>
+<line x1="1322.0" y1="621.0" x2="1366.0" y2="621.0" stroke="#000000" stroke-width="1.6"/>
+<line x1="1344.0" y1="645.0" x2="1326.0" y2="671.0" stroke="#000000" stroke-width="1.6"/>
+<line x1="1344.0" y1="645.0" x2="1362.0" y2="671.0" stroke="#000000" stroke-width="1.6"/>
+<text x="1344.0" y="687.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#000000">Admin /</text>
+<text x="1344.0" y="705.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#000000">Pengelola</text>
+<line x1="118.0" y1="621.0" x2="252.4" y2="131.0" stroke="#000000" stroke-width="1.35" marker-end="url(#uc-arrow)"/>
+<line x1="118.0" y1="621.0" x2="293.7" y2="203.0" stroke="#000000" stroke-width="1.35" marker-end="url(#uc-arrow)"/>
+<line x1="118.0" y1="621.0" x2="332.4" y2="275.0" stroke="#000000" stroke-width="1.35" marker-end="url(#uc-arrow)"/>
+<line x1="118.0" y1="621.0" x2="740.0" y2="120.0" stroke="#000000" stroke-width="1.35" marker-end="url(#uc-arrow)"/>
+<line x1="1322.0" y1="621.0" x2="1040.0" y2="120.0" stroke="#000000" stroke-width="1.35" marker-end="url(#uc-arrow)"/>
+<line x1="118.0" y1="621.0" x2="740.0" y2="206.0" stroke="#000000" stroke-width="1.35" marker-end="url(#uc-arrow)"/>
+<line x1="1322.0" y1="621.0" x2="1040.0" y2="206.0" stroke="#000000" stroke-width="1.35" marker-end="url(#uc-arrow)"/>
+<line x1="118.0" y1="621.0" x2="740.0" y2="294.0" stroke="#000000" stroke-width="1.35" marker-end="url(#uc-arrow)"/>
+<line x1="1322.0" y1="621.0" x2="1040.0" y2="294.0" stroke="#000000" stroke-width="1.35" marker-end="url(#uc-arrow)"/>
+<line x1="118.0" y1="621.0" x2="740.0" y2="382.0" stroke="#000000" stroke-width="1.35" marker-end="url(#uc-arrow)"/>
+<line x1="1322.0" y1="621.0" x2="1040.0" y2="382.0" stroke="#000000" stroke-width="1.35" marker-end="url(#uc-arrow)"/>
+<line x1="118.0" y1="621.0" x2="740.0" y2="470.0" stroke="#000000" stroke-width="1.35" marker-end="url(#uc-arrow)"/>
+<line x1="1322.0" y1="621.0" x2="1040.0" y2="470.0" stroke="#000000" stroke-width="1.35" marker-end="url(#uc-arrow)"/>
+<line x1="118.0" y1="621.0" x2="740.0" y2="558.0" stroke="#000000" stroke-width="1.35" marker-end="url(#uc-arrow)"/>
+<line x1="1322.0" y1="621.0" x2="1040.0" y2="558.0" stroke="#000000" stroke-width="1.35" marker-end="url(#uc-arrow)"/>
+<line x1="118.0" y1="621.0" x2="740.0" y2="646.0" stroke="#000000" stroke-width="1.35" marker-end="url(#uc-arrow)"/>
+<line x1="1322.0" y1="621.0" x2="1040.0" y2="646.0" stroke="#000000" stroke-width="1.35" marker-end="url(#uc-arrow)"/>
+<line x1="118.0" y1="621.0" x2="740.0" y2="734.0" stroke="#000000" stroke-width="1.35" marker-end="url(#uc-arrow)"/>
+<line x1="1322.0" y1="621.0" x2="1040.0" y2="734.0" stroke="#000000" stroke-width="1.35" marker-end="url(#uc-arrow)"/>
+<line x1="118.0" y1="621.0" x2="740.0" y2="822.0" stroke="#000000" stroke-width="1.35" marker-end="url(#uc-arrow)"/>
+<line x1="1322.0" y1="621.0" x2="1040.0" y2="822.0" stroke="#000000" stroke-width="1.35" marker-end="url(#uc-arrow)"/>
+<line x1="118.0" y1="621.0" x2="740.0" y2="910.0" stroke="#000000" stroke-width="1.35" marker-end="url(#uc-arrow)"/>
+<line x1="1322.0" y1="621.0" x2="1040.0" y2="910.0" stroke="#000000" stroke-width="1.35" marker-end="url(#uc-arrow)"/>
+<line x1="118.0" y1="621.0" x2="740.0" y2="998.0" stroke="#000000" stroke-width="1.35" marker-end="url(#uc-arrow)"/>
+<line x1="1322.0" y1="621.0" x2="1040.0" y2="998.0" stroke="#000000" stroke-width="1.35" marker-end="url(#uc-arrow)"/>
+<line x1="118.0" y1="621.0" x2="740.0" y2="1086.0" stroke="#000000" stroke-width="1.35" marker-end="url(#uc-arrow)"/>
+<line x1="1322.0" y1="621.0" x2="1040.0" y2="1086.0" stroke="#000000" stroke-width="1.35" marker-end="url(#uc-arrow)"/>
+<ellipse cx="338.0" cy="108.0" rx="126.0" ry="29.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/><text x="338.0" y="104.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Mengelola Pengguna,</text>
+<text x="338.0" y="121.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Sandi &amp; Akses Admin</text>
+<ellipse cx="378.0" cy="180.0" rx="124.0" ry="29.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/><text x="378.0" y="176.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Mengelola Pengaturan</text>
+<text x="378.0" y="193.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Usaha &amp; Pembulatan</text>
+<ellipse cx="418.0" cy="252.0" rx="126.0" ry="29.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/><text x="418.0" y="248.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Mengelola Alokasi &amp;</text>
+<text x="418.0" y="265.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Kapasitas Aktivitas</text>
+<ellipse cx="890.0" cy="120.0" rx="148.0" ry="27.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/><text x="890.0" y="124.7" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Login</text>
+<ellipse cx="890.0" cy="206.0" rx="148.0" ry="30.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/><text x="890.0" y="202.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Melihat Ringkasan</text>
+<text x="890.0" y="219.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Dashboard</text>
+<ellipse cx="890.0" cy="294.0" rx="148.0" ry="31.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/><text x="890.0" y="290.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Mengelola Bahan Baku</text>
+<text x="890.0" y="307.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">&amp; Pembelian Berulang</text>
+<ellipse cx="890.0" cy="382.0" rx="148.0" ry="30.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/><text x="890.0" y="378.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Mengelola Menu</text>
+<text x="890.0" y="395.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">&amp; Resep</text>
+<ellipse cx="890.0" cy="470.0" rx="148.0" ry="31.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/><text x="890.0" y="466.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Mencatat Pengeluaran</text>
+<text x="890.0" y="483.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Operasional</text>
+<ellipse cx="890.0" cy="558.0" rx="148.0" ry="30.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/><text x="890.0" y="554.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Mengelola Kategori</text>
+<text x="890.0" y="571.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Pengeluaran</text>
+<ellipse cx="890.0" cy="646.0" rx="148.0" ry="30.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/><text x="890.0" y="642.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Mengelola Produksi</text>
+<text x="890.0" y="659.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Bulanan</text>
+<ellipse cx="890.0" cy="734.0" rx="148.0" ry="31.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/><text x="890.0" y="730.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Menghitung HPP &amp;</text>
+<text x="890.0" y="747.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Simulasi Harga Jual</text>
+<ellipse cx="890.0" cy="822.0" rx="148.0" ry="31.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/><text x="890.0" y="818.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Menyimpan &amp; Melihat</text>
+<text x="890.0" y="835.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Riwayat HPP</text>
+<ellipse cx="890.0" cy="910.0" rx="148.0" ry="31.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/><text x="890.0" y="906.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Melihat Laporan &amp;</text>
+<text x="890.0" y="923.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Ekspor PDF / Excel</text>
+<ellipse cx="890.0" cy="998.0" rx="148.0" ry="30.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/><text x="890.0" y="994.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Mengganti Kata</text>
+<text x="890.0" y="1011.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Sandi Sendiri</text>
+<ellipse cx="890.0" cy="1086.0" rx="148.0" ry="27.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/><text x="890.0" y="1090.7" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Logout</text>
+</svg>

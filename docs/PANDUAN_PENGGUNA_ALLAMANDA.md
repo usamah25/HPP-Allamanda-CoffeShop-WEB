@@ -514,6 +514,39 @@ Label tersebut hanya pengingat bahwa pembaruan harga bahan tersebut sudah lebih 
 ### 10. Apakah data awal Oktober dan November 2026 boleh diubah atau dihapus?
 **Boleh.** Seluruh data Oktober dan November 2026 adalah contoh awal untuk presentasi dan latihan. Anda bebas mengedit angkanya sesuai kondisi nyata kedai, menghapus baris yang tidak diperlukan, atau langsung mulai mencatat transaksi aktual pada bulan berjalan.
 
+### 11. Apa perbedaan hak akses Pemilik (Owner) dan Admin?
+- **Pemilik (Owner)** memiliki akses penuh termasuk tombol **`Pengguna`** di kanan atas untuk **membuat akun user baru**, **mengganti kata sandi Admin**, **mencabut akses Admin** yang sudah tidak bekerja, serta mengatur pembulatan/pengaturan usaha.
+- **Admin / Pengelola** dapat menjalankan seluruh operasional harian (bahan, resep, pengeluaran, produksi bulanan, hitung HPP, dan laporan) serta mengganti **kata sandi miliknya sendiri** melalui ikon kunci di kanan atas, tetapi **tidak dapat** membuat akun baru, melihat daftar pengguna, mengganti sandi akun lain, atau mencabut akses siapa pun.
+
+---
+
+## BAB 10 — Mengelola Pengguna & Kata Sandi (Pemilik vs Admin)
+
+Aplikasi memisahkan peran **Pemilik (`Owner`)** dan **Admin (`Admin`)** agar pengelolaan akun kedai tetap aman ketika terjadi penambahan atau pergantian staf.
+
+### 10.1 Membuka halaman `Kelola Pengguna` (Khusus Pemilik)
+
+1. Masuk menggunakan akun **Pemilik**. Di baris atas kanan aplikasi akan terlihat tombol **`Pengguna`** beraksen oranye (tombol ini tidak tampil saat masuk sebagai Admin).
+2. Klik **`Pengguna`** untuk melihat ringkasan jumlah akun (Total, Pemilik, Admin) serta daftar seluruh anggota usaha.
+
+### 10.2 Menambah akun pengguna baru (Khusus Pemilik)
+
+1. Di halaman **`Kelola Pengguna`**, klik tombol **`Tambah User`** di pojok kanan atas.
+2. Isi **Nama Lengkap** *(opsional, mis. `Kasir Shift Pagi`)*, **Email Login**, pilih **Peran Akun** (`Admin / Pengelola` atau `Pemilik`), lalu masukkan **Kata Sandi Awal** *(minimal 6 karakter)* dan konfirmasinya.
+3. Klik **`Buat Akun`**. Akun langsung aktif dan siap dipakai masuk ke usaha **Allamanda Kopi Bintaro**.
+
+### 10.3 Mengganti kata sandi Admin & mencabut akses (Khusus Pemilik)
+
+- **Ganti Sandi Admin:** pada baris akun Admin yang diinginkan, klik **`Ganti Sandi`**, masukkan kata sandi baru (minimal 6 karakter) dan konfirmasinya, lalu klik **`Simpan Sandi Baru`**. Kata sandi Admin langsung berubah seketika.
+- **Cabut Akses Admin:** jika staf sudah tidak bekerja, klik **`Cabut Akses`** lalu konfirmasi. Akun tersebut langsung diblokir dari aplikasi, sementara **seluruh riwayat HPP dan pengeluaran yang pernah dicatat tetap tersimpan aman**.
+
+### 10.4 Mengganti kata sandi sendiri (Pemilik & Admin)
+
+Baik **Pemilik** maupun **Admin** dapat mengganti kata sandi akun miliknya sendiri kapan saja:
+1. Klik ikon **kunci** di baris atas kanan aplikasi (di sebelah ikon keluar).
+2. Masukkan **Kata Sandi Saat Ini**, **Kata Sandi Baru** (minimal 6 karakter), dan konfirmasinya.
+3. Klik **`Simpan Sandi`**.
+
 ---
 
 *Disusun untuk **Allamanda Kopi Bintaro** — jika membutuhkan bantuan teknis atau penyesuaian akun/server, hubungi tim pengembang aplikasi.*

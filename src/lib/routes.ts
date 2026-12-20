@@ -29,6 +29,7 @@ export const AppRoutes = {
   productActivityUsage: "/abc/pemakaian",
   productionVolumes: "/abc/volume",
   laporan: "/laporan",
+  team: "/pengguna",
   calculationDetail: (id: string) => `/laporan/riwayat/${id}`,
   hppCalculation: (productId?: string) =>
     productId

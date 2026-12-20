@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2660" height="1740" viewBox="0 0 2660 1740">
+  <defs>
+    <marker id="cls-arrow" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#222222"/>
+    </marker>
+    </defs>
+  <rect x="0" y="0" width="2660" height="1740" fill="#FFFFFF"/>
+  <polyline points="570.0,140.0 770.0,140.0" fill="none" stroke="#333333" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#cls-arrow)"/>
+<text x="584.0" y="132.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111">1</text>
+<text x="756.0" y="132.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111">*</text>
+<text x="670.0" y="130.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">Tergabung</text>
+<polyline points="1320.0,140.0 1100.0,140.0" fill="none" stroke="#333333" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#cls-arrow)"/>
+<text x="1306.0" y="132.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111">1</text>
+<text x="1114.0" y="132.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111">*</text>
+<text x="1210.0" y="130.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">Memiliki</text>
+<polyline points="1482.5,251.0 1482.5,340.0 272.5,340.0 272.5,445.0" fill="none" stroke="#333333" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#cls-arrow)"/>
+<text x="1496.5" y="269.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111">1</text>
+<text x="286.5" y="435.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111">*</text>
+<text x="306.5" y="401.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">Memiliki</text>
+<polyline points="1482.5,340.0 737.5,340.0 737.5,445.0" fill="none" stroke="#333333" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#cls-arrow)"/>
+<text x="751.5" y="435.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111">*</text>
+<text x="771.5" y="401.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">Memiliki</text>
+<polyline points="1482.5,340.0 1230.0,340.0 1230.0,445.0" fill="none" stroke="#333333" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#cls-arrow)"/>
+<text x="1244.0" y="435.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111">*</text>
+<text x="1264.0" y="401.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">Memiliki</text>
+<polyline points="1482.5,340.0 1722.5,340.0 1722.5,445.0" fill="none" stroke="#333333" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#cls-arrow)"/>
+<text x="1736.5" y="435.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111">*</text>
+<text x="1756.5" y="401.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">Memiliki</text>
+<polyline points="1482.5,340.0 2237.5,340.0 2237.5,445.0" fill="none" stroke="#333333" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#cls-arrow)"/>
+<text x="2251.5" y="435.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111">*</text>
+<text x="2271.5" y="401.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">Memiliki</text>
+<polyline points="232.5,711.0 232.5,990.0" fill="none" stroke="#333333" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#cls-arrow)"/>
+<text x="218.5" y="729.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111">1</text>
+<text x="218.5" y="980.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111">*</text>
+<text x="194.5" y="850.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">Dicatat</text>
+<polyline points="342.5,711.0 342.5,855.0 640.0,855.0 640.0,990.0" fill="none" stroke="#333333" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#cls-arrow)"/>
+<text x="356.5" y="729.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111">1</text>
+<text x="626.0" y="980.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111">*</text>
+<text x="491.2" y="845.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">Digunakan</text>
+<polyline points="672.5,711.0 672.5,895.0 750.0,895.0 750.0,990.0" fill="none" stroke="#333333" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#cls-arrow)"/>
+<text x="658.5" y="729.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111">1</text>
+<text x="764.0" y="980.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111">*</text>
+<text x="636.5" y="825.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">Memiliki</text>
+<polyline points="747.5,711.0 747.5,865.0 1117.5,865.0 1117.5,990.0" fill="none" stroke="#333333" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#cls-arrow)"/>
+<text x="761.5" y="729.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111">1</text>
+<text x="1131.5" y="980.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111">*</text>
+<text x="932.5" y="855.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">Diproduksi</text>
+<polyline points="822.5,711.0 822.5,820.0 1500.0,820.0 1500.0,990.0" fill="none" stroke="#333333" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#cls-arrow)"/>
+<text x="836.5" y="729.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111">1</text>
+<text x="1486.0" y="980.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111">*</text>
+<text x="1135.0" y="808.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">Dihitung</text>
+<polyline points="260.0,140.0 45.0,140.0 45.0,1650.0 1550.0,1650.0 1550.0,1336.0" fill="none" stroke="#333333" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#cls-arrow)"/>
+<text x="244.0" y="132.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111">1</text>
+<text x="1564.0" y="1354.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111">*</text>
+<text x="760.0" y="1640.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">Mencatat</text>
+<polyline points="1285.0,651.0 1285.0,915.0 1925.0,915.0 1925.0,990.0" fill="none" stroke="#333333" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#cls-arrow)"/>
+<text x="1299.0" y="669.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111">1</text>
+<text x="1911.0" y="980.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111">*</text>
+<text x="1785.0" y="905.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">Mengelompokkan</text>
+<polyline points="1682.5,671.0 1682.5,868.0 2050.0,868.0 2050.0,990.0" fill="none" stroke="#333333" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#cls-arrow)"/>
+<text x="1668.5" y="689.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111">1</text>
+<text x="2064.0" y="980.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111">*</text>
+<text x="1880.0" y="858.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">Disinkronkan</text>
+<polyline points="1782.5,671.0 1782.5,815.0 2322.5,815.0 2322.5,990.0" fill="none" stroke="#333333" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#cls-arrow)"/>
+<text x="1796.5" y="689.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111">1</text>
+<text x="2308.5" y="980.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111">*</text>
+<text x="2050.0" y="805.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">Dialokasikan</text>
+<polyline points="2373.0,651.0 2373.0,868.0 2477.5,868.0 2477.5,990.0" fill="none" stroke="#333333" stroke-width="1.3" stroke-linejoin="miter" marker-end="url(#cls-arrow)"/>
+<text x="2387.0" y="669.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111">1</text>
+<text x="2491.5" y="980.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111111">*</text>
+<text x="2517.5" y="922.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#111111">Menerima</text>
+<rect x="260.0" y="65.0" width="310.0" height="186.0" fill="#FFFFFF" stroke="#555555" stroke-width="1.35"/>
+<rect x="260.0" y="65.0" width="310.0" height="30" fill="#EFEFEF" stroke="#555555" stroke-width="1.35"/>
+<line x1="260.0" y1="173.0" x2="570.0" y2="173.0" stroke="#555555" stroke-width="1.2"/>
+<text x="415.0" y="85.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#111111">USERS</text>
+<text x="270.0" y="117.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-uuid id_user</text>
+<text x="270.0" y="137.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-varchar email</text>
+<text x="270.0" y="157.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-varchar password</text>
+<text x="270.0" y="195.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+login(email, password) : bool</text>
+<text x="270.0" y="215.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+logout() : void</text>
+<text x="270.0" y="235.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+gantiSandiSendiri(lama, baru) : bool</text>
+<rect x="770.0" y="65.0" width="330.0" height="206.0" fill="#FFFFFF" stroke="#555555" stroke-width="1.35"/>
+<rect x="770.0" y="65.0" width="330.0" height="30" fill="#EFEFEF" stroke="#555555" stroke-width="1.35"/>
+<line x1="770.0" y1="173.0" x2="1100.0" y2="173.0" stroke="#555555" stroke-width="1.2"/>
+<text x="935.0" y="85.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#111111">WORKSPACE_MEMBERS</text>
+<text x="780.0" y="117.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-uuid id_workspace</text>
+<text x="780.0" y="137.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-uuid id_user</text>
+<text x="780.0" y="157.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-enum role</text>
+<text x="780.0" y="195.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+cekPeran(id_user) : enum</text>
+<text x="780.0" y="215.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+buatUserBaru(data) : uuid</text>
+<text x="780.0" y="235.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+gantiSandiAdmin(id, sandi) : bool</text>
+<text x="780.0" y="255.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+cabutAksesAdmin(id) : bool</text>
+<rect x="1320.0" y="65.0" width="325.0" height="186.0" fill="#FFFFFF" stroke="#555555" stroke-width="1.35"/>
+<rect x="1320.0" y="65.0" width="325.0" height="30" fill="#EFEFEF" stroke="#555555" stroke-width="1.35"/>
+<line x1="1320.0" y1="193.0" x2="1645.0" y2="193.0" stroke="#555555" stroke-width="1.2"/>
+<text x="1482.5" y="85.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#111111">WORKSPACES</text>
+<text x="1330.0" y="117.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-uuid id_workspace</text>
+<text x="1330.0" y="137.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-varchar name</text>
+<text x="1330.0" y="157.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-int rounding_step</text>
+<text x="1330.0" y="177.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-enum capacity_mode</text>
+<text x="1330.0" y="215.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+buatWorkspaceAwal(name) : uuid</text>
+<text x="1330.0" y="235.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+ubahPengaturan(data) : bool</text>
+<rect x="110.0" y="445.0" width="325.0" height="266.0" fill="#FFFFFF" stroke="#555555" stroke-width="1.35"/>
+<rect x="110.0" y="445.0" width="325.0" height="30" fill="#EFEFEF" stroke="#555555" stroke-width="1.35"/>
+<line x1="110.0" y1="633.0" x2="435.0" y2="633.0" stroke="#555555" stroke-width="1.2"/>
+<text x="272.5" y="465.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#111111">INGREDIENTS</text>
+<text x="120.0" y="497.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-uuid id_ingredient</text>
+<text x="120.0" y="517.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-varchar name</text>
+<text x="120.0" y="537.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-enum base_unit</text>
+<text x="120.0" y="557.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-numeric purchase_price</text>
+<text x="120.0" y="577.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-numeric purchase_qty_base</text>
+<text x="120.0" y="597.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-numeric waste_pct</text>
+<text x="120.0" y="617.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-uuid id_workspace</text>
+<text x="120.0" y="655.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+tambahBahan(data) : bool</text>
+<text x="120.0" y="675.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+ubahBahan(id, data) : bool</text>
+<text x="120.0" y="695.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+arsipkanBahan(id) : bool</text>
+<rect x="580.0" y="445.0" width="315.0" height="266.0" fill="#FFFFFF" stroke="#555555" stroke-width="1.35"/>
+<rect x="580.0" y="445.0" width="315.0" height="30" fill="#EFEFEF" stroke="#555555" stroke-width="1.35"/>
+<line x1="580.0" y1="633.0" x2="895.0" y2="633.0" stroke="#555555" stroke-width="1.2"/>
+<text x="737.5" y="465.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#111111">PRODUCTS</text>
+<text x="590.0" y="497.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-uuid id_product</text>
+<text x="590.0" y="517.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-varchar name</text>
+<text x="590.0" y="537.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-varchar category</text>
+<text x="590.0" y="557.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-numeric yield_qty</text>
+<text x="590.0" y="577.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-varchar yield_label</text>
+<text x="590.0" y="597.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-bool is_active</text>
+<text x="590.0" y="617.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-uuid id_workspace</text>
+<text x="590.0" y="655.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+tambahMenu(data) : bool</text>
+<text x="590.0" y="675.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+ubahMenu(id, data) : bool</text>
+<text x="590.0" y="695.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+nonaktifkanMenu(id) : bool</text>
+<rect x="1065.0" y="445.0" width="330.0" height="206.0" fill="#FFFFFF" stroke="#555555" stroke-width="1.35"/>
+<rect x="1065.0" y="445.0" width="330.0" height="30" fill="#EFEFEF" stroke="#555555" stroke-width="1.35"/>
+<line x1="1065.0" y1="593.0" x2="1395.0" y2="593.0" stroke="#555555" stroke-width="1.2"/>
+<text x="1230.0" y="465.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#111111">EXPENSE_CATEGORIES</text>
+<text x="1075.0" y="497.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-uuid id_category</text>
+<text x="1075.0" y="517.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-varchar name</text>
+<text x="1075.0" y="537.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-enum default_classification</text>
+<text x="1075.0" y="557.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-bool is_active</text>
+<text x="1075.0" y="577.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-uuid id_workspace</text>
+<text x="1075.0" y="615.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+tambahKategori(data) : bool</text>
+<text x="1075.0" y="635.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+simpanAlokasiDefault(items) : bool</text>
+<rect x="1565.0" y="445.0" width="315.0" height="226.0" fill="#FFFFFF" stroke="#555555" stroke-width="1.35"/>
+<rect x="1565.0" y="445.0" width="315.0" height="30" fill="#EFEFEF" stroke="#555555" stroke-width="1.35"/>
+<line x1="1565.0" y1="613.0" x2="1880.0" y2="613.0" stroke="#555555" stroke-width="1.2"/>
+<text x="1722.5" y="465.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#111111">RESOURCE_COSTS</text>
+<text x="1575.0" y="497.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-uuid id_resource_cost</text>
+<text x="1575.0" y="517.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-date period</text>
+<text x="1575.0" y="537.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-varchar name</text>
+<text x="1575.0" y="557.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-numeric amount</text>
+<text x="1575.0" y="577.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-enum source_type</text>
+<text x="1575.0" y="597.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-uuid id_workspace</text>
+<text x="1575.0" y="635.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+sinkronDariPengeluaran() : uuid</text>
+<text x="1575.0" y="655.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+ambilTotalPool(period) : numeric</text>
+<rect x="2080.0" y="445.0" width="315.0" height="206.0" fill="#FFFFFF" stroke="#555555" stroke-width="1.35"/>
+<rect x="2080.0" y="445.0" width="315.0" height="30" fill="#EFEFEF" stroke="#555555" stroke-width="1.35"/>
+<line x1="2080.0" y1="593.0" x2="2395.0" y2="593.0" stroke="#555555" stroke-width="1.2"/>
+<text x="2237.5" y="465.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#111111">ACTIVITIES</text>
+<text x="2090.0" y="497.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-uuid id_activity</text>
+<text x="2090.0" y="517.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-varchar name</text>
+<text x="2090.0" y="537.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-enum cost_class</text>
+<text x="2090.0" y="557.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-varchar driver_name</text>
+<text x="2090.0" y="577.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-uuid id_workspace</text>
+<text x="2090.0" y="615.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+hitungTarifAktivitas(period) : json</text>
+<text x="2090.0" y="635.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+aturKapasitas(period, qty) : bool</text>
+<rect x="110.0" y="990.0" width="325.0" height="226.0" fill="#FFFFFF" stroke="#555555" stroke-width="1.35"/>
+<rect x="110.0" y="990.0" width="325.0" height="30" fill="#EFEFEF" stroke="#555555" stroke-width="1.35"/>
+<line x1="110.0" y1="1158.0" x2="435.0" y2="1158.0" stroke="#555555" stroke-width="1.2"/>
+<text x="272.5" y="1010.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#111111">INGREDIENT_PURCHASES</text>
+<text x="120.0" y="1042.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-uuid id_purchase</text>
+<text x="120.0" y="1062.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-date purchased_at</text>
+<text x="120.0" y="1082.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-numeric qty_input</text>
+<text x="120.0" y="1102.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-varchar unit_input</text>
+<text x="120.0" y="1122.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-numeric total_price</text>
+<text x="120.0" y="1142.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-uuid id_ingredient</text>
+<text x="120.0" y="1180.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+catatPembelian(data) : uuid</text>
+<text x="120.0" y="1200.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+hapusPembelian(id) : bool</text>
+<rect x="555.0" y="990.0" width="300.0" height="186.0" fill="#FFFFFF" stroke="#555555" stroke-width="1.35"/>
+<rect x="555.0" y="990.0" width="300.0" height="30" fill="#EFEFEF" stroke="#555555" stroke-width="1.35"/>
+<line x1="555.0" y1="1118.0" x2="855.0" y2="1118.0" stroke="#555555" stroke-width="1.2"/>
+<text x="705.0" y="1010.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#111111">RECIPE_ITEMS</text>
+<text x="565.0" y="1042.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-uuid id_recipe_item</text>
+<text x="565.0" y="1062.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-numeric qty_base</text>
+<text x="565.0" y="1082.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-uuid id_product</text>
+<text x="565.0" y="1102.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-uuid id_ingredient</text>
+<text x="565.0" y="1140.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+simpanTakaran(data) : bool</text>
+<text x="565.0" y="1160.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+hitungPratinjauBahan() : numeric</text>
+<rect x="965.0" y="990.0" width="305.0" height="186.0" fill="#FFFFFF" stroke="#555555" stroke-width="1.35"/>
+<rect x="965.0" y="990.0" width="305.0" height="30" fill="#EFEFEF" stroke="#555555" stroke-width="1.35"/>
+<line x1="965.0" y1="1118.0" x2="1270.0" y2="1118.0" stroke="#555555" stroke-width="1.2"/>
+<text x="1117.5" y="1010.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#111111">PRODUCTION_VOLUMES</text>
+<text x="975.0" y="1042.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-uuid id_volume</text>
+<text x="975.0" y="1062.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-date period</text>
+<text x="975.0" y="1082.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-numeric units_produced</text>
+<text x="975.0" y="1102.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-uuid id_product</text>
+<text x="975.0" y="1140.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+simpanVolumeBulanan(data) : bool</text>
+<text x="975.0" y="1160.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+ambilTotalProduksi(period) : numeric</text>
+<rect x="1380.0" y="990.0" width="340.0" height="346.0" fill="#FFFFFF" stroke="#555555" stroke-width="1.35"/>
+<rect x="1380.0" y="990.0" width="340.0" height="30" fill="#EFEFEF" stroke="#555555" stroke-width="1.35"/>
+<line x1="1380.0" y1="1238.0" x2="1720.0" y2="1238.0" stroke="#555555" stroke-width="1.2"/>
+<text x="1550.0" y="1010.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#111111">CALCULATIONS</text>
+<text x="1390.0" y="1042.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-uuid id_calculation</text>
+<text x="1390.0" y="1062.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-date period</text>
+<text x="1390.0" y="1082.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-numeric material_cost</text>
+<text x="1390.0" y="1102.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-numeric labor_cost</text>
+<text x="1390.0" y="1122.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-numeric overhead_cost</text>
+<text x="1390.0" y="1142.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-numeric unit_cost</text>
+<text x="1390.0" y="1162.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-enum pricing_method</text>
+<text x="1390.0" y="1182.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-numeric suggested_price</text>
+<text x="1390.0" y="1202.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-uuid id_product</text>
+<text x="1390.0" y="1222.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-uuid id_user</text>
+<text x="1390.0" y="1260.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+hitungHPP(id_product, period) : json</text>
+<text x="1390.0" y="1280.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+simulasiHarga(method, pct) : json</text>
+<text x="1390.0" y="1300.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+simpanRiwayat(data) : uuid</text>
+<text x="1390.0" y="1320.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+eksporLaporan(format) : file</text>
+<rect x="1825.0" y="990.0" width="330.0" height="306.0" fill="#FFFFFF" stroke="#555555" stroke-width="1.35"/>
+<rect x="1825.0" y="990.0" width="330.0" height="30" fill="#EFEFEF" stroke="#555555" stroke-width="1.35"/>
+<line x1="1825.0" y1="1218.0" x2="2155.0" y2="1218.0" stroke="#555555" stroke-width="1.2"/>
+<text x="1990.0" y="1010.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#111111">EXPENSES</text>
+<text x="1835.0" y="1042.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-uuid id_expense</text>
+<text x="1835.0" y="1062.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-varchar name</text>
+<text x="1835.0" y="1082.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-enum classification</text>
+<text x="1835.0" y="1102.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-numeric amount</text>
+<text x="1835.0" y="1122.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-date transaction_date</text>
+<text x="1835.0" y="1142.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-date period</text>
+<text x="1835.0" y="1162.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-enum source_type</text>
+<text x="1835.0" y="1182.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-uuid id_category</text>
+<text x="1835.0" y="1202.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-uuid id_resource_cost</text>
+<text x="1835.0" y="1240.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+catatPengeluaran(data) : uuid</text>
+<text x="1835.0" y="1260.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+ubahPengeluaran(id, data) : bool</text>
+<text x="1835.0" y="1280.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+hapusPengeluaran(id) : bool</text>
+<rect x="2260.0" y="990.0" width="325.0" height="146.0" fill="#FFFFFF" stroke="#555555" stroke-width="1.35"/>
+<rect x="2260.0" y="990.0" width="325.0" height="30" fill="#EFEFEF" stroke="#555555" stroke-width="1.35"/>
+<line x1="2260.0" y1="1098.0" x2="2585.0" y2="1098.0" stroke="#555555" stroke-width="1.2"/>
+<text x="2422.5" y="1010.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#111111">RESOURCE_ALLOCATIONS</text>
+<text x="2270.0" y="1042.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-uuid id_resource_cost</text>
+<text x="2270.0" y="1062.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-uuid id_activity</text>
+<text x="2270.0" y="1082.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">-numeric share_pct</text>
+<text x="2270.0" y="1120.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#111111">+simpanAlokasi100Persen(items) : bool</text>
+</svg>

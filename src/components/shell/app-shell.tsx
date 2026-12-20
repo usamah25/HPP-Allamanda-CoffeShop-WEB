@@ -7,11 +7,14 @@ import {
   BarChart2,
   BookOpen,
   Home,
+  KeyRound,
   LogOut,
   Package,
+  Users,
   Wallet,
 } from "lucide-react";
 import { useWorkspace } from "@/components/providers";
+import { ChangeOwnPasswordModal } from "@/components/features/change-own-password-modal";
 import {
   AppErrorView,
   AppLoadingView,
@@ -86,11 +89,13 @@ export function AppShell({ children }: { children: ReactNode }) {
   const { activeWorkspace, signOut } = useWorkspace();
   const [confirmLogout, setConfirmLogout] = useState(false);
   const [signingOut, setSigningOut] = useState(false);
+  const [changePasswordOpen, setChangePasswordOpen] = useState(false);
+  const isOwner = activeWorkspace?.role === "owner";
 
   return (
     <div className="flex min-h-screen flex-col bg-background">
       <header className="sticky top-0 z-30 border-b border-line bg-background">
-        <div className="mx-auto flex h-[58px] max-w-5xl items-center justify-between px-5">
+        <div className="mx-auto flex h-[58px] max-w-5xl items-center justify-between gap-2 px-5">
           <div className="min-w-0">
             <div className="flex items-baseline gap-1">
               <span className="truncate text-[18px] font-medium tracking-[-0.35px] text-ink">
@@ -102,21 +107,56 @@ export function AppShell({ children }: { children: ReactNode }) {
               />
             </div>
             {activeWorkspace ? (
-              <div className="text-[11.5px] leading-tight text-muted">
-                Peran: {WORKSPACE_ROLE_LABEL[activeWorkspace.role]}
+              <div className="flex items-center gap-1.5 text-[11.5px] leading-tight text-muted">
+                <span>Peran:</span>
+                <span
+                  data-testid="shell-role-label"
+                  className={
+                    isOwner ? "font-medium text-accent" : "font-medium text-ink"
+                  }
+                >
+                  {WORKSPACE_ROLE_LABEL[activeWorkspace.role]}
+                </span>
               </div>
             ) : null}
           </div>
 
-          <button
-            type="button"
-            aria-label="Keluar akun"
-            data-testid="shell-logout-button"
-            onClick={() => setConfirmLogout(true)}
-            className="flex h-12 w-12 items-center justify-center rounded-[8px] text-ink transition-colors hover:bg-surface"
-          >
-            <LogOut className="h-5 w-5" strokeWidth={1.7} />
-          </button>
+          <div className="flex shrink-0 items-center gap-1">
+            {isOwner ? (
+              <Link
+                href={AppRoutes.team}
+                aria-label="Kelola pengguna"
+                title="Kelola Pengguna (Khusus Pemilik)"
+                data-testid="shell-team-button"
+                className="inline-flex h-10 items-center gap-1.5 rounded-[8px] border border-accent/35 bg-accent-surface px-2.5 text-[12.5px] font-medium text-accent transition-colors hover:bg-accent hover:text-background"
+              >
+                <Users className="h-4 w-4" strokeWidth={1.8} />
+                <span className="hidden sm:inline">Pengguna</span>
+              </Link>
+            ) : null}
+
+            <button
+              type="button"
+              aria-label="Ganti kata sandi"
+              title="Ganti kata sandi"
+              data-testid="shell-password-button"
+              onClick={() => setChangePasswordOpen(true)}
+              className="flex h-10 w-10 items-center justify-center rounded-[8px] text-ink transition-colors hover:bg-surface"
+            >
+              <KeyRound className="h-[19px] w-[19px]" strokeWidth={1.7} />
+            </button>
+
+            <button
+              type="button"
+              aria-label="Keluar akun"
+              title="Keluar akun"
+              data-testid="shell-logout-button"
+              onClick={() => setConfirmLogout(true)}
+              className="flex h-10 w-10 items-center justify-center rounded-[8px] text-ink transition-colors hover:bg-surface"
+            >
+              <LogOut className="h-5 w-5" strokeWidth={1.7} />
+            </button>
+          </div>
         </div>
       </header>
 
@@ -165,6 +205,11 @@ export function AppShell({ children }: { children: ReactNode }) {
           })}
         </div>
       </nav>
+
+      <ChangeOwnPasswordModal
+        open={changePasswordOpen}
+        onClose={() => setChangePasswordOpen(false)}
+      />
 
       <ConfirmDialog
         open={confirmLogout}
