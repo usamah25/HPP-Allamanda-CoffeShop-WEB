@@ -117,7 +117,7 @@ npm run build
 
 - `src/` — Kode aplikasi web Next.js 16 + TypeScript + Tailwind CSS (UI, fitur Bahan, Menu & Resep, Biaya, Produksi, Hitung HPP, Laporan & Ekspor PDF/Excel).
 - `public/` — Ikon aplikasi dan font lokal **Outfit** (self-hosted).
-- `supabase/` — Seluruh migrasi SQL `0001`–`0014` (mesin hitung HPP ABC PostgreSQL, tabel, indeks, fungsi RPC, kebijakan RLS, serta pengujian SQL).
+- `supabase/` — Seluruh migrasi SQL `0001`–`0014` (mesin hitung HPP ABC PostgreSQL, tabel, indeks, fungsi RPC, kebijakan RLS, pengujian SQL) serta Edge Function `manage-workspace-users` untuk manajemen pengguna khusus Pemilik.
 - `tools/` — Oracle referensi Python (`abc_reference.py`, `test_reference.py`) dan pengujian validasi FX-02.
-- `docs/` — Panduan pengguna klien (`PANDUAN_PENGGUNA_ALLAMANDA.md`), dokumentasi teknis & runbook produksi (`PRODUCTION-RUNBOOK.md`), serta seluruh diagram sistem di `docs/diagrams/` (ERD, Transformasi ERD ke LRS, LRS, Use Case, Class Diagram, dan 11 Activity Diagram).
+- `docs/` — Panduan pengguna klien (`PANDUAN_PENGGUNA_ALLAMANDA.md`), dokumentasi teknis & runbook produksi (`PRODUCTION-RUNBOOK.md`), serta seluruh 31 diagram sistem terbaru di `docs/diagrams/` (ERD, Transformasi ERD ke LRS, LRS, Use Case, Class Diagram, 13 Activity Diagram, dan 13 Sequence Diagram).
 - `package.json` & `package-lock.json` — Daftar paket terkunci agar instalasi stabil dan bebas perbedaan versi.
