@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="940" height="850" viewBox="0 0 940 850">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1080" viewBox="0 0 900 1080">
   <defs>
     <marker id="act-arrow" viewBox="0 0 10 10" refX="9" refY="5"
             markerWidth="8.5" markerHeight="8.5" orient="auto">
@@ -10,50 +10,54 @@
       <path d="M 0 1 L 10 5 L 0 9 z" fill="#E53935"/>
     </marker>
     </defs>
-  <rect x="0" y="0" width="940" height="850" fill="#FFFFFF"/>
-  <rect x="2" y="2" width="936" height="846" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
-<line x1="2" y1="38" x2="938" y2="38" stroke="#000000" stroke-width="2"/>
-<line x1="340" y1="2" x2="340" y2="848" stroke="#000000" stroke-width="2"/>
-<text x="170.0" y="25" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="700" fill="#000000">Pengguna (Owner / Admin)</text>
-<text x="640.0" y="25" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="700" fill="#000000">Sistem Allamanda HPP</text>
-<text x="170.0" y="58.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000000">Mulai</text><circle cx="170.0" cy="82.0" r="14" fill="#000000" stroke="#E53935" stroke-width="2.6"/>
-<polyline points="170.0,97.0 170.0,125.0" fill="none" stroke="#E53935" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow-red)"/>
-<rect x="67.5" y="127.0" width="205.0" height="66.0" rx="12" ry="12" fill="#FFFFFF" stroke="#000000" stroke-width="2"/><text x="170.0" y="156.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.8" fill="#000000">Membuka fitur</text>
-<text x="170.0" y="173.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.8" fill="#000000">Hitung HPP</text>
-<polyline points="272.5,160.0 535.5,160.0" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
-<rect x="537.5" y="127.0" width="205.0" height="66.0" rx="12" ry="12" fill="#FFFFFF" stroke="#000000" stroke-width="2"/><text x="640.0" y="156.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.8" fill="#000000">Menampilkan pemilih</text>
-<text x="640.0" y="173.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.8" fill="#000000">menu &amp; periode</text>
-<polyline points="640.0,193.0 640.0,285.0 274.5,285.0" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
-<rect x="67.5" y="252.0" width="205.0" height="66.0" rx="12" ry="12" fill="#FFFFFF" stroke="#000000" stroke-width="2"/><text x="170.0" y="281.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.8" fill="#000000">Pilih menu, metode</text>
-<text x="170.0" y="298.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.8" fill="#000000">margin/markup &amp; %</text>
-<polyline points="170.0,318.0 170.0,353.0" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
-<rect x="67.5" y="355.0" width="205.0" height="66.0" rx="12" ry="12" fill="#FFFFFF" stroke="#000000" stroke-width="2"/><text x="170.0" y="384.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.8" fill="#000000">Klik Hitung / Simpan</text>
-<text x="170.0" y="401.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.8" fill="#000000">ke Riwayat HPP</text>
-<polyline points="272.5,388.0 614.0,388.0" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
-<polygon points="640.0,364.0 664.0,388.0 640.0,412.0 616.0,388.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
-<polyline points="640.0,412.0 640.0,443.0" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
-<rect x="370.0" y="444.5" width="524.0" height="7" fill="#000000"/>
-<rect x="370.0" y="580.5" width="524.0" height="7" fill="#000000"/>
-<polyline points="457.3,451.5 457.3,477.0" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
-<rect x="378.0" y="479.0" width="158.7" height="74.0" rx="12" ry="12" fill="#FFFFFF" stroke="#000000" stroke-width="2"/><text x="457.3" y="511.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.0" fill="#000000">Hitung bahan baku</text>
-<text x="457.3" y="529.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.0" fill="#000000">(termasuk susut)</text>
-<polyline points="457.3,553.0 457.3,579.0" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
-<polyline points="632.0,451.5 632.0,477.0" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
-<rect x="552.7" y="479.0" width="158.7" height="74.0" rx="12" ry="12" fill="#FFFFFF" stroke="#000000" stroke-width="2"/><text x="632.0" y="511.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.0" fill="#000000">Hitung tarif &amp; beban</text>
-<text x="632.0" y="529.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.0" fill="#000000">tenaga kerja + overhead</text>
-<polyline points="632.0,553.0 632.0,579.0" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
-<polyline points="806.7,451.5 806.7,477.0" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
-<rect x="727.3" y="479.0" width="158.7" height="74.0" rx="12" ry="12" fill="#FFFFFF" stroke="#000000" stroke-width="2"/><text x="806.7" y="511.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.0" fill="#000000">Hitung harga jual &amp;</text>
-<text x="806.7" y="529.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.0" fill="#000000">simpan snapshot RPC</text>
-<polyline points="806.7,553.0 806.7,579.0" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
-<polyline points="640.0,587.5 640.0,614.0" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
-<polygon points="640.0,616.0 664.0,640.0 640.0,664.0 616.0,640.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
-<polyline points="664.0,640.0 916.0,640.0 916.0,160.0 744.5,160.0" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
-<text x="678.0" y="632.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Data Kurang</text>
-<polyline points="640.0,664.0 640.0,689.0" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
-<text x="652.0" y="682.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Lengkap</text>
-<rect x="525.5" y="691.0" width="229.0" height="66.0" rx="12" ry="12" fill="#FFFFFF" stroke="#000000" stroke-width="2"/><text x="640.0" y="720.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.8" fill="#000000">Menampilkan HPP,</text>
-<text x="640.0" y="737.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.8" fill="#000000">saran harga &amp; margin</text>
-<polyline points="640.0,757.0 640.0,777.0" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
-<circle cx="640.0" cy="796.0" r="17" fill="#FFFFFF" stroke="#E53935" stroke-width="2.6"/><circle cx="640.0" cy="796.0" r="11.5" fill="#000000"/><text x="640.0" y="832.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000000">Selesai</text>
+  <rect x="0" y="0" width="900" height="1080" fill="#FFFFFF"/>
+  <rect x="2" y="2" width="896" height="1076" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<line x1="2" y1="36" x2="898" y2="36" stroke="#000000" stroke-width="2"/>
+<line x1="445" y1="2" x2="445" y2="1078" stroke="#000000" stroke-width="2"/>
+<text x="222.5" y="24" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#000000">Pengguna (Owner / Admin)</text>
+<text x="672.5" y="24" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#000000">Sistem Allamanda HPP</text>
+<text x="222.0" y="52.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Mulai</text><circle cx="222.0" cy="74.0" r="13.5" fill="#000000" stroke="#E53935" stroke-width="2.5"/>
+<polyline points="222.0,88.0 222.0,114.0" fill="none" stroke="#E53935" stroke-width="1.9" stroke-linejoin="miter" marker-end="url(#act-arrow-red)"/>
+<rect x="114.0" y="117.0" width="216.0" height="58.0" rx="11" ry="11" fill="#FFFFFF" stroke="#000000" stroke-width="1.9"/><text x="222.0" y="142.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#000000">Membuka fitur</text>
+<text x="222.0" y="159.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#000000">&quot;Hitung HPP&quot;</text>
+<polyline points="330.0,146.0 557.0,146.0" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
+<rect x="559.0" y="117.0" width="226.0" height="58.0" rx="11" ry="11" fill="#FFFFFF" stroke="#000000" stroke-width="1.9"/><text x="672.0" y="142.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#000000">Menampilkan pemilih</text>
+<text x="672.0" y="159.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#000000">menu &amp; bulan periode</text>
+<polyline points="672.0,175.0 672.0,226.0 332.0,226.0" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
+<rect x="114.0" y="197.0" width="216.0" height="58.0" rx="11" ry="11" fill="#FFFFFF" stroke="#000000" stroke-width="1.9"/><text x="222.0" y="222.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#000000">Memilih menu dan</text>
+<text x="222.0" y="239.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#000000">periode perhitungan</text>
+<polyline points="222.0,255.0 222.0,296.0 557.0,296.0" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
+<rect x="559.0" y="265.0" width="226.0" height="62.0" rx="11" ry="11" fill="#FFFFFF" stroke="#000000" stroke-width="1.9"/><text x="672.0" y="292.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#000000">Memanggil RPC hpp_calculate</text>
+<text x="672.0" y="309.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#000000">(bahan + TK + overhead)</text>
+<polyline points="672.0,327.0 672.0,358.0" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
+<polygon points="672.0,358.0 724.0,388.0 672.0,418.0 620.0,388.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.9"/><text x="672.0" y="384.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.8" fill="#000000">Data</text>
+<text x="672.0" y="399.4" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.8" fill="#000000">lengkap?</text>
+<polyline points="724.0,388.0 866.0,388.0 866.0,146.0 787.0,146.0" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
+<text x="734.0" y="380.4" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#000000">Kurang</text>
+<polyline points="672.0,418.0 672.0,450.0" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
+<text x="684.0" y="438.4" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#000000">Lengkap</text>
+<rect x="559.0" y="453.0" width="226.0" height="58.0" rx="11" ry="11" fill="#FFFFFF" stroke="#000000" stroke-width="1.9"/><text x="672.0" y="478.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#000000">Menampilkan rincian</text>
+<text x="672.0" y="495.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#000000">HPP per gelas / porsi</text>
+<polyline points="672.0,511.0 672.0,558.0 336.0,558.0" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
+<rect x="110.0" y="528.0" width="224.0" height="60.0" rx="11" ry="11" fill="#FFFFFF" stroke="#000000" stroke-width="1.9"/><text x="222.0" y="554.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#000000">Pilih metode Markup /</text>
+<text x="222.0" y="571.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#000000">Margin, % &amp; pembulatan</text>
+<polyline points="222.0,588.0 222.0,624.0 557.0,624.0" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
+<rect x="559.0" y="594.0" width="226.0" height="60.0" rx="11" ry="11" fill="#FFFFFF" stroke="#000000" stroke-width="1.9"/><text x="672.0" y="620.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#000000">Menampilkan saran</text>
+<text x="672.0" y="637.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#000000">harga jual &amp; laba unit</text>
+<polyline points="672.0,654.0 672.0,712.0 286.0,712.0" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
+<polygon points="222.0,670.0 284.0,712.0 222.0,754.0 160.0,712.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.9"/><text x="222.0" y="708.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.0" fill="#000000">Simpan ke</text>
+<text x="222.0" y="723.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.0" fill="#000000">Riwayat?</text>
+<polyline points="222.0,754.0 222.0,788.0" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
+<text x="234.0" y="774.4" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#000000">Ya</text>
+<rect x="119.0" y="791.0" width="206.0" height="54.0" rx="11" ry="11" fill="#FFFFFF" stroke="#000000" stroke-width="1.9"/><text x="222.0" y="822.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#000000">Klik &quot;Simpan ke Riwayat&quot;</text>
+<polyline points="325.0,818.0 557.0,818.0" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
+<rect x="559.0" y="787.0" width="226.0" height="62.0" rx="11" ry="11" fill="#FFFFFF" stroke="#000000" stroke-width="1.9"/><text x="672.0" y="814.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#000000">Mengunci snapshot HPP</text>
+<text x="672.0" y="831.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#000000">via save_calculation</text>
+<polyline points="672.0,849.0 672.0,932.0 336.0,932.0" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
+<polyline points="160.0,712.0 52.0,712.0 52.0,932.0 110.0,932.0" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
+<text x="72.0" y="704.4" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#000000">Tidak</text>
+<rect x="112.0" y="903.0" width="220.0" height="58.0" rx="11" ry="11" fill="#FFFFFF" stroke="#000000" stroke-width="1.9"/><text x="222.0" y="928.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#000000">Melihat hasil HPP,</text>
+<text x="222.0" y="945.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#000000">harga jual &amp; margin</text>
+<polyline points="222.0,961.0 222.0,1004.0" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
+<circle cx="222.0" cy="1022.0" r="16.5" fill="#FFFFFF" stroke="#E53935" stroke-width="2.5"/><circle cx="222.0" cy="1022.0" r="11" fill="#000000"/><text x="222.0" y="1056.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Selesai</text>
 </svg>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="940" height="850" viewBox="0 0 940 850">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="720" viewBox="0 0 860 720">
   <defs>
     <marker id="act-arrow" viewBox="0 0 10 10" refX="9" refY="5"
             markerWidth="8.5" markerHeight="8.5" orient="auto">
@@ -10,49 +10,36 @@
       <path d="M 0 1 L 10 5 L 0 9 z" fill="#E53935"/>
     </marker>
     </defs>
-  <rect x="0" y="0" width="940" height="850" fill="#FFFFFF"/>
-  <rect x="2" y="2" width="936" height="846" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
-<line x1="2" y1="38" x2="938" y2="38" stroke="#000000" stroke-width="2"/>
-<line x1="340" y1="2" x2="340" y2="848" stroke="#000000" stroke-width="2"/>
-<text x="170.0" y="25" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="700" fill="#000000">Pengguna (Owner / Admin)</text>
-<text x="640.0" y="25" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="700" fill="#000000">Sistem Allamanda HPP</text>
-<text x="170.0" y="58.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000000">Mulai</text><circle cx="170.0" cy="82.0" r="14" fill="#000000" stroke="#E53935" stroke-width="2.6"/>
-<polyline points="170.0,97.0 170.0,125.0" fill="none" stroke="#E53935" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow-red)"/>
-<rect x="67.5" y="127.0" width="205.0" height="66.0" rx="12" ry="12" fill="#FFFFFF" stroke="#000000" stroke-width="2"/><text x="170.0" y="156.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.8" fill="#000000">Klik ikon Keluar di</text>
-<text x="170.0" y="173.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.8" fill="#000000">header aplikasi</text>
-<polyline points="272.5,160.0 535.5,160.0" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
-<rect x="537.5" y="127.0" width="205.0" height="66.0" rx="12" ry="12" fill="#FFFFFF" stroke="#000000" stroke-width="2"/><text x="640.0" y="156.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.8" fill="#000000">Menampilkan dialog</text>
-<text x="640.0" y="173.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.8" fill="#000000">konfirmasi keluar</text>
-<polyline points="640.0,193.0 640.0,285.0 274.5,285.0" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
-<rect x="67.5" y="252.0" width="205.0" height="66.0" rx="12" ry="12" fill="#FFFFFF" stroke="#000000" stroke-width="2"/><text x="170.0" y="281.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.8" fill="#000000">Memilih konfirmasi</text>
-<text x="170.0" y="298.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.8" fill="#000000">keluar sesi</text>
-<polyline points="170.0,318.0 170.0,353.0" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
-<rect x="67.5" y="355.0" width="205.0" height="66.0" rx="12" ry="12" fill="#FFFFFF" stroke="#000000" stroke-width="2"/><text x="170.0" y="392.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.8" fill="#000000">Klik tombol Keluar</text>
-<polyline points="272.5,388.0 614.0,388.0" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
-<polygon points="640.0,364.0 664.0,388.0 640.0,412.0 616.0,388.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
-<polyline points="640.0,412.0 640.0,443.0" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
-<rect x="370.0" y="444.5" width="524.0" height="7" fill="#000000"/>
-<rect x="370.0" y="580.5" width="524.0" height="7" fill="#000000"/>
-<polyline points="457.3,451.5 457.3,477.0" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
-<rect x="378.0" y="479.0" width="158.7" height="74.0" rx="12" ry="12" fill="#FFFFFF" stroke="#000000" stroke-width="2"/><text x="457.3" y="511.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.0" fill="#000000">Memanggil signOut</text>
-<text x="457.3" y="529.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.0" fill="#000000">Supabase Auth</text>
-<polyline points="457.3,553.0 457.3,579.0" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
-<polyline points="632.0,451.5 632.0,477.0" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
-<rect x="552.7" y="479.0" width="158.7" height="74.0" rx="12" ry="12" fill="#FFFFFF" stroke="#000000" stroke-width="2"/><text x="632.0" y="511.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.0" fill="#000000">Menghapus cookie</text>
-<text x="632.0" y="529.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.0" fill="#000000">sesi &amp; cache lokal</text>
-<polyline points="632.0,553.0 632.0,579.0" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
-<polyline points="806.7,451.5 806.7,477.0" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
-<rect x="727.3" y="479.0" width="158.7" height="74.0" rx="12" ry="12" fill="#FFFFFF" stroke="#000000" stroke-width="2"/><text x="806.7" y="511.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.0" fill="#000000">Mengunci akses</text>
-<text x="806.7" y="529.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.0" fill="#000000">rute terlindungi</text>
-<polyline points="806.7,553.0 806.7,579.0" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
-<polyline points="640.0,587.5 640.0,614.0" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
-<polygon points="640.0,616.0 664.0,640.0 640.0,664.0 616.0,640.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
-<polyline points="664.0,640.0 916.0,640.0 916.0,160.0 744.5,160.0" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
-<text x="678.0" y="632.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Batal</text>
-<polyline points="640.0,664.0 640.0,689.0" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
-<text x="652.0" y="682.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Ya</text>
-<rect x="525.5" y="691.0" width="229.0" height="66.0" rx="12" ry="12" fill="#FFFFFF" stroke="#000000" stroke-width="2"/><text x="640.0" y="720.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.8" fill="#000000">Mengarahkan ulang ke</text>
-<text x="640.0" y="737.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.8" fill="#000000">halaman Login</text>
-<polyline points="640.0,757.0 640.0,777.0" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
-<circle cx="640.0" cy="796.0" r="17" fill="#FFFFFF" stroke="#E53935" stroke-width="2.6"/><circle cx="640.0" cy="796.0" r="11.5" fill="#000000"/><text x="640.0" y="832.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000000">Selesai</text>
+  <rect x="0" y="0" width="860" height="720" fill="#FFFFFF"/>
+  <rect x="2" y="2" width="856" height="716" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<line x1="2" y1="36" x2="858" y2="36" stroke="#000000" stroke-width="2"/>
+<line x1="420" y1="2" x2="420" y2="718" stroke="#000000" stroke-width="2"/>
+<text x="210.0" y="24" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#000000">Pengguna (Owner / Admin)</text>
+<text x="640.0" y="24" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#000000">Sistem Allamanda HPP</text>
+<text x="210.0" y="56.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Mulai</text><circle cx="210.0" cy="78.0" r="13.5" fill="#000000" stroke="#E53935" stroke-width="2.5"/>
+<polyline points="210.0,92.0 210.0,120.0" fill="none" stroke="#E53935" stroke-width="1.9" stroke-linejoin="miter" marker-end="url(#act-arrow-red)"/>
+<rect x="100.0" y="122.0" width="220.0" height="60.0" rx="11" ry="11" fill="#FFFFFF" stroke="#000000" stroke-width="1.9"/><text x="210.0" y="148.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#000000">Klik ikon Keluar di</text>
+<text x="210.0" y="165.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#000000">header aplikasi</text>
+<polyline points="320.0,152.0 528.0,152.0" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
+<rect x="530.0" y="122.0" width="220.0" height="60.0" rx="11" ry="11" fill="#FFFFFF" stroke="#000000" stroke-width="1.9"/><text x="640.0" y="148.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#000000">Menampilkan dialog</text>
+<text x="640.0" y="165.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#000000">konfirmasi keluar</text>
+<polyline points="640.0,182.0 640.0,246.0 266.0,246.0" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
+<polygon points="210.0,206.0 264.0,246.0 210.0,286.0 156.0,246.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.9"/><text x="210.0" y="242.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#000000">Konfirmasi</text>
+<text x="210.0" y="257.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.2" fill="#000000">keluar?</text>
+<polyline points="156.0,246.0 104.0,246.0 104.0,336.0" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
+<text x="124.0" y="238.4" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#000000">Batal</text>
+<rect x="22.0" y="339.0" width="164.0" height="58.0" rx="11" ry="11" fill="#FFFFFF" stroke="#000000" stroke-width="1.9"/><text x="104.0" y="364.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#000000">Tetap di halaman</text>
+<text x="104.0" y="381.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#000000">aktif saat ini</text>
+<polyline points="210.0,286.0 210.0,316.0 298.0,316.0 298.0,412.0" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
+<text x="254.0" y="308.4" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#000000">Ya, Keluar</text>
+<rect x="206.0" y="415.0" width="184.0" height="58.0" rx="11" ry="11" fill="#FFFFFF" stroke="#000000" stroke-width="1.9"/><text x="298.0" y="448.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#000000">Klik tombol Keluar</text>
+<polyline points="390.0,444.0 518.0,444.0" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
+<rect x="520.0" y="413.0" width="240.0" height="62.0" rx="11" ry="11" fill="#FFFFFF" stroke="#000000" stroke-width="1.9"/><text x="640.0" y="440.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#000000">Menghapus sesi Auth,</text>
+<text x="640.0" y="457.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#000000">cookie &amp; cache lokal</text>
+<polyline points="640.0,475.0 640.0,520.0" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
+<rect x="520.0" y="522.0" width="240.0" height="60.0" rx="11" ry="11" fill="#FFFFFF" stroke="#000000" stroke-width="1.9"/><text x="640.0" y="548.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#000000">Mengarahkan ulang ke</text>
+<text x="640.0" y="565.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.2" fill="#000000">halaman Login</text>
+<polyline points="104.0,397.0 104.0,666.0 621.0,666.0" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
+<polyline points="640.0,582.0 640.0,648.0" fill="none" stroke="#000000" stroke-width="1.9" stroke-linejoin="miter" marker-end="url(#act-arrow)"/>
+<circle cx="640.0" cy="666.0" r="16.5" fill="#FFFFFF" stroke="#E53935" stroke-width="2.5"/><circle cx="640.0" cy="666.0" r="11" fill="#000000"/><text x="640.0" y="700.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#000000">Selesai</text>
 </svg>
